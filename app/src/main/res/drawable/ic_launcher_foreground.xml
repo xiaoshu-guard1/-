@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 盾牌 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20 L82,32 V56 C82,74 70,86 54,92 C38,86 26,74 26,56 V32 Z" />
+    <!-- 小树 -->
+    <path
+        android:fillColor="#2E7D52"
+        android:pathData="M54,40 L66,58 H58 V74 H50 V58 H42 Z" />
+</vector>
